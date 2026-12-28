@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@theme {
+  --color-background: #ffffff;
+  --color-foreground: #16342e;
+  --color-primary: #125746;
+  --color-primary-foreground: #ffffff;
+  --color-muted: #edf1ef;
+  --color-muted-foreground: #63716c;
+  --color-border: #dce4df;
+  --color-input: #dce4df;
+  --color-ring: #267c65;
+  --color-accent: #e1f0e7;
+  --color-accent-foreground: #16342e;
+  --color-secondary: #eef4ee;
+  --color-secondary-foreground: #16342e;
+  --color-destructive: #a83939;
+}
+:root {font-family: 'Inter', 'Segoe UI', system-ui, sans-serif; color:#203b33; background:#f5f7f3; font-synthesis:none}
+body {margin:0; min-width:320px}
+button {cursor:pointer}
+button:disabled {cursor:not-allowed}
+button:focus-visible, a:focus-visible {outline:2px solid #267c65;outline-offset:3px}
+::selection{background:#b8e7cd;color:#173e30}
+

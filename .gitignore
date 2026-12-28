@@ -1,0 +1,50 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing artifacts
+.pytest_cache/
+pytest-cache-files-*/
+.coverage
+htmlcov/
+
+# ChromaDB and generated databases
+backend/vector_store/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build
+dist/
+.vite/
+
+# Model caches
+.cache/
+hf-cache/
+
+# Logs
+*.log
+logs/
+
+# IDE and editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
